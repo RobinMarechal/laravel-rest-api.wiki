@@ -17,16 +17,16 @@ To do that, all you have to do is to override the `delete()` method of your cont
 ```php
 class UsersController extends Controller  
 {    
-   /**  
-	* Delete a user 
-	* @param $id The user's id  
-	* @return RestResponse /!\ Mandatory !  
-	*/ 
-	public function delete($id): RestResponse  
-	{  
-		parent::delete($id);  
-	    $users = User::all();  
-	    return RestResponse::make($users);  
+    /**  
+     * Delete a user 
+     * @param $id The user's id  
+     * @return RestResponse /!\ Mandatory !  
+     */ 
+    public function delete($id): RestResponse  
+    {  
+	parent::delete($id);  
+	$users = User::all();  
+	return RestResponse::make($users);  
     }  
 }
 ```
@@ -38,15 +38,15 @@ Imagine you have two tables: `users` and `posts` and the following _models_:
 ```php
 class User extends Model  
 {    
-  public function posts(){  
-	  return $this->hasMany('App\Post');  
-  }
+    public function posts(){  
+        return $this->hasMany('App\Post');  
+    }
 }
 
 class Post extends Model  
 {  
     public function user(){  
-	    return $this->belongsTo('App\User');  
+        return $this->belongsTo('App\User');  
     }    
 }
 ```
@@ -75,15 +75,15 @@ use RobinMarechal\RestApi\Rest\RestResponse;
 class UsersController extends Controller  
 {    
     /**  
-	 * Find the last post published by a user 
-	 * @param $id the user's id  
-	 * @return RestResponse /!\ Mandatory !  
-	 */  
-	public function getLastPost($id): RestResponse  
-	{  
-	    $post = Post::where('user_id', $id)->orderBy('published_at', 'DESC')->first();  
-	    return RestResponse::make($post);  
-	}
+     * Find the last post published by a user 
+     * @param $id the user's id  
+     * @return RestResponse /!\ Mandatory !  
+     */  
+    public function getLastPost($id): RestResponse  
+    {  
+	$post = Post::where('user_id', $id)->orderBy('published_at', 'DESC')->first();  
+        return RestResponse::make($post);  
+    }
 }
 ```
 **As simple as that.**
