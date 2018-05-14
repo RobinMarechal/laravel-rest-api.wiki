@@ -13,6 +13,6 @@ Feel free to send me feedbacks!
 
 - [Installation](https://github.com/RobinMarechal/laravel-rest-api/blob/master/README.md#installation)
 - [Create required files](https://github.com/RobinMarechal/laravel-rest-api/blob/master/README.md#prepare-your-api)
-- [Write API calls](https://github.com/RobinMarechal/laravel-rest-api/wiki/write_api_calls)
-- [Custom API call handling](https://github.com/RobinMarechal/laravel-rest-api/wiki/custom_api_call_handling)
-- [Override configs](https://github.com/RobinMarechal/laravel-rest-api/wiki/override_configs)
+- [Write API calls](https://github.com/RobinMarechal/laravel-rest-api/wiki/Write-API-calls)
+- [Custom API call handling](https://github.com/RobinMarechal/laravel-rest-api/wiki/Custom-API-call-handling)
+- [Override configs](https://github.com/RobinMarechal/laravel-rest-api/wiki/Override-configs)
